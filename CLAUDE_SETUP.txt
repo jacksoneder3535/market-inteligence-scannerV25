@@ -1,0 +1,16 @@
+Streamlit Secrets (App settings > Secrets):
+ANTHROPIC_API_KEY = "your key"
+CLAUDE_ENABLED = true
+CLAUDE_MONTHLY_BUDGET = 5
+
+Optional:
+FRED_API_KEY = "your FRED key"
+COINGECKO_API_KEY = "your CoinGecko Demo key"
+CLAUDE_HAIKU_MODEL = "exact id from Claude research > Check available models"
+CLAUDE_SONNET_MODEL = "exact id from Claude research > Check available models"
+CLAUDE_HAIKU_INPUT_RATE = 1
+CLAUDE_HAIKU_OUTPUT_RATE = 5
+CLAUDE_SONNET_INPUT_RATE = 3
+CLAUDE_SONNET_OUTPUT_RATE = 15
+Rates are USD per million tokens and only drive the local budget estimate. Check current pricing and set them if they differ.
+Run on a private app only. Set spending limits in the Anthropic Console as well.
